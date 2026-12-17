@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lotus Bloom Ventures</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Lotus <span>Bloom</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open>Cart <span class="badge" data-cart-count>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Wholesale and retail</p>
+          <h1>Lotus Bloom Ventures</h1>
+          <p class="lead">Dealers in general goods, drinks, water, beverages, disposables and more.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop now</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        <img class="hero-image" src="images/banner.jpg" alt="Lotus Bloom Ventures">
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Wholesale and retail</strong><span>Buy small or in bulk</span></div>
+        <div><strong>Wide selection</strong><span>Drinks, water and disposables</span></div>
+        <div><strong>Easy ordering</strong><span>Call or WhatsApp us</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Shop by category</h2>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Lotus Bloom Ventures deals in the wholesale and retail of general goods, drinks, water, beverages and disposables.</p>
+        <p>We are located at Taifa-Burkina adjacent Mebroni Pharmacy - Accra .</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Call: <a href="tel:0244951269">0244951269</a> · WhatsApp: <a href="https://wa.me/233275785403">0275785403</a></p>
+      <p>&copy; <span id="year"></span> Lotus Bloom Ventures</p>
+    </div>
+  </footer>
+
+  <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <p>Total: <strong id="cart-total"></strong></p>
+    <button class="btn btn-block" data-checkout>Order on WhatsApp</button>
+  </div>
+</aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/index.js"></script>
+  
+</body>
+</html>

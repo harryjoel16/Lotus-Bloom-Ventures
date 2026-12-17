@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Lotus Bloom Ventures</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Lotus <span>Bloom</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open>Cart <span class="badge" data-cart-count>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Our products</h1>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="chips" id="filters"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search" placeholder="Search products…">
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+        <p id="result-count"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Call: <a href="tel:0244951269">0244951269</a> · WhatsApp: <a href="https://wa.me/233275785403">0275785403</a></p>
+      <p>&copy; <span id="year"></span> Lotus Bloom Ventures</p>
+    </div>
+  </footer>
+
+  <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <p>Total: <strong id="cart-total"></strong></p>
+    <button class="btn btn-block" data-checkout>Order on WhatsApp</button>
+  </div>
+</aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
